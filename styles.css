@@ -23,7 +23,7 @@
   --code-bg: #22201A;
   --code-ink: #EBE7DE;
   --mono: "Cascadia Code", "SFMono-Regular", Consolas, ui-monospace, monospace;
-  --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font: "MiSans VF", "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
   --sidebar-w: 278px;
   --toc-w: 180px;
   --top-h: 60px;
@@ -450,4 +450,3 @@ kbd { display: inline-flex; align-items: center; justify-content: center; gap: 2
   .toast-region { right: 10px; bottom: 12px; left: 10px; align-items: center; }
   .toast { width: auto; max-width: 100%; }
 }
-

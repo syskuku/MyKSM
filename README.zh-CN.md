@@ -1,4 +1,4 @@
-﻿# My Kit Style Manual（MyKSM）
+# My Kit Style Manual（MyKSM）
 
 [English](README.md) · **简体中文** · [在线示例](https://syskuku.github.io/MyKSM/)
 
@@ -28,8 +28,11 @@ python -m http.server 8080
 | 示例组件 | Button、Checkbox、Switch、Badge、Tabs、Toast |
 | 变体示例 | `/variants` — 同一设计系统的 Standard、Compact、Editorial 三种语气 |
 | 空槽位 | 其余 51 个组件仍保留在目录中，进入后显示明确的 Empty slot 页面 |
+| 字体 | 在线 MiSans（可变字体 `MiSans VF` 150–700 + Heavy 900，来自 npm 包 `misans@5.0.0`，经 jsDelivr 加载；Apache-2.0），带系统字体回退 |
 
 具体 demo 集合由 `data.js` 的 `"demo": true` 决定；`previews.js` 只实现这六个交互示例。搜索仍然覆盖 57 个组件名称。
+
+界面的 `--font` 使用 `"MiSans VF"`。`misans-fonts.css` 保存 npm 包 `misans@5.0.0` 的 `@font-face` 定义并把字体地址指向 jsDelivr：一个覆盖 150–700 字重的可变字体，加上 900 的 Heavy 静态字重。浏览器只请求当前页面用到的 WOFF2 Unicode 分片，仓库不提交任何字体二进制文件。700 以上的 CSS 字重匹配到 Heavy 900，而不是依赖浏览器伪粗体。CDN 不可用时回退到本地系统字体。来源与许可证见[字体与致谢](#字体与致谢)。
 
 ## 目录
 
@@ -38,6 +41,7 @@ index.html         文档外壳：顶栏、侧栏、搜索框、toast 区域
 styles.css         基础文档外壳样式（公开子集）
 styles-v11.css     卡其主题、深色模式、右上角控制项、变体页
 demo.css           六个 demo 与 Empty slot 页面的样式
+misans-fonts.css   在线 MiSans VF 的 @font-face 入口（Apache-2.0）；WOFF2 地址指向 jsDelivr
 data.js            57 个组件槽位 + 六个 demo 的完整元数据
 data-en.js         六个 demo 的英文元数据
 previews.js        六个交互预览
@@ -75,21 +79,27 @@ NOTICE.md          内容、品牌与私有设计的边界
 **不在开源范围内：**
 - MyKSM 名称、标志与品牌身份；
 - 完整的私有 MyKSM 字段指南及其全部 57 个精心设计的组件页面；
-- 本仓库中不存在的私有图片、设计内容、字体与内部来源材料。
+- 私有图片、设计内容、私有字体与内部来源材料。
 
 **公开 starter 中：**
 - 57 个槽位全部保留，便于目录结构完整；
 - 仅 Button、Checkbox、Switch、Badge、Tabs、Toast 六个槽位有完整示例；
 - 其余 51 个槽位显示 **Empty slot**，请用自己的文案、组件和示例填充；
-- 不包含第三方 UI 源码、私有字体或私有图片素材。
+- 不包含第三方 UI 源码、私有字体文件或私有图片素材；MiSans 演示字体仅按许可从公开 npm 的在线 CSS 加载。
 
 若你基于 MyKSM 改编自己的设计系统，请替换名称、示例文案与 demo 内容。更细节的品牌/内容边界见 [NOTICE.md](NOTICE.md)。
+
+## 字体与致谢
+
+在线示例的文字使用 **MiSans**。字体二进制文件不随仓库分发：`misans-fonts.css` 由 npm 包 [`misans@5.0.0`](https://github.com/dsrkafuu/misans) 的 CSS 入口生成（可变字体 MiSans VF 加 Heavy 字重），其中 WOFF2 地址指向 jsDelivr。MiSans 版权归 小米 / 北京小米移动软件有限公司；该 npm 包采用 Apache-2.0 许可。托管到 GitHub Pages 时，WOFF2 由第三方在线请求。如需离线使用，请换成你有许可的字体栈。
+
+其余界面外壳与六个示例为本仓库原创内容；默认的卡其/暖纸风格是公开 starter 的展示语言，不是要求别人照抄的模板。
 
 ## 配套 Skill
 
 设计系统网页构建 skill 已单独放在仓库：**[syskuku/myksm-design-system-builder](https://github.com/syskuku/myksm-design-system-builder)**。
 
-它帮助 AI 从设计文档、界面截图与代码文件出发，完成取证 → token / 组件清单 → 页面搭建 → 主题/语言切换 → 验证 → 边界交付；其中包含 `SKILL.md`、质量检查表与源码扫描脚本。中文 README 在 [该仓库的 README.zh-CN.md](https://github.com/syskuku/myksm-design-system-builder/blob/main/README.zh-CN.md)。
+它帮助 AI 从设计文档、界面截图与代码文件出发，完成取证 → 原创视觉方向 → token / 字体匹配 → 57 类型覆盖清单 → 页面搭建 → 主题/语言切换 → 验证 → 边界交付。v1.1 特别强调：可参考 starter 的工程结构，但要产出独立的设计语言；字体要按证据匹配、实际加载并验证；6 个示例 + 51 个 Empty slot 不能冒充全量完成。中文 README 在 [该仓库的 README.zh-CN.md](https://github.com/syskuku/myksm-design-system-builder/blob/main/README.zh-CN.md)。
 
 ## 许可
 
