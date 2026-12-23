@@ -1,0 +1,94 @@
+/* MyKSM public starter — example stage CSS for the six demo components.
+   The full MyKSM field guide styles are not part of this repository. */
+.example-canvas > * { max-width: 100%; }
+.p-stack { display: flex; width: 100%; max-width: 560px; flex-direction: column; gap: 12px; }
+.p-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.p-row--center { justify-content: center; margin-bottom: 2px; }
+.p-label { flex: none; width: 28px; color: var(--faint); font-size: 9.5px; letter-spacing: .03em; }
+.p-caption { margin: 0; color: var(--faint); font-size: 11px; line-height: 1.65; text-align: center; }
+.p-panel { width: 100%; max-width: 480px; padding: 13px 17px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); box-shadow: 0 8px 18px rgba(75, 60, 30, .045); }
+.p-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 7px; padding-top: 9px; border-top: 1px solid var(--line-soft); color: var(--muted); font-size: 11px; line-height: 1.55; }
+.p-foot strong { color: var(--accent-deep); font-family: var(--mono); }
+
+/* Button */
+.p-button-demo { max-width: 660px; align-items: stretch; }
+.p-button-demo .p-row--center .c-btn.primary { min-width: 110px; }
+
+/* Checkbox */
+.p-checkrow { display: flex; align-items: flex-start; gap: 9px; padding: 8px 0; font-size: 12px; line-height: 1.5; cursor: pointer; }
+.p-checkrow--all { padding-bottom: 10px; margin-bottom: 2px; border-bottom: 1px dashed var(--line); }
+.p-checkrow b { display: block; font-size: 12.3px; font-weight: 600; }
+.p-checkrow small { display: block; margin-top: 1px; color: var(--muted); font-size: 10.5px; line-height: 1.45; }
+.p-checkrow.is-disabled { opacity: .5; cursor: not-allowed; }
+.p-check { flex: none; width: 17px; height: 17px; margin: 0; accent-color: var(--accent); cursor: pointer; }
+
+/* Switch */
+.p-switchrow { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid var(--line-soft); }
+.p-switchrow:last-of-type { border-bottom: 0; }
+.p-switchrow b { display: block; font-size: 12.3px; font-weight: 600; }
+.p-switchrow small { display: block; margin-top: 1px; color: var(--muted); font-size: 10.5px; line-height: 1.45; }
+.p-switch { position: relative; flex: none; width: 40px; height: 24px; padding: 0; border-radius: 999px; background: var(--line-strong); transition: background .18s; }
+.p-switch span { position: absolute; left: 3px; top: 3px; width: 18px; height: 18px; border-radius: 50%; background: #fff; box-shadow: 0 1px 4px rgba(30, 15, 0, .23); transition: transform .18s; }
+.p-switch[aria-checked="true"] { background: var(--accent); }
+.p-switch[aria-checked="true"] span { transform: translateX(16px); }
+.p-switch:disabled { opacity: .45; cursor: not-allowed; }
+.p-switch:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+/* Badge */
+.p-badge-demo { width: 100%; max-width: 520px; display: flex; flex-direction: column; align-items: center; gap: 15px; }
+.p-badge-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; }
+.p-iconbtn { position: relative; display: grid; place-items: center; width: 41px; height: 41px; border: 1px solid var(--line); border-radius: 50%; background: var(--surface); color: var(--ink-soft); }
+.p-iconbtn:hover { border-color: var(--accent); }
+.p-iconbtn .c-badge { position: absolute; right: -3px; top: -2px; display: grid; place-items: center; min-width: 17px; min-height: 17px; padding: 0 4px; border-radius: 999px; background: var(--accent); color: #fff; font-family: var(--mono); font-size: 8.5px; line-height: 1; box-shadow: 0 0 0 2px var(--surface); }
+.p-iconbtn .c-badge.is-hidden { display: none; }
+.p-badge-tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+
+/* Tabs */
+.p-tabs { width: 100%; max-width: 470px; }
+.p-tablist { display: flex; flex-wrap: wrap; gap: 2px; margin-bottom: 11px; border-bottom: 1px solid var(--line); }
+.p-tab { position: relative; margin-bottom: -1px; padding: 8px 11px 9px; border-bottom: 2px solid transparent; color: var(--muted); font-size: 11.3px; }
+.p-tab em { margin-left: 2px; color: var(--faint); font-family: var(--mono); font-size: 9.3px; font-style: normal; }
+.p-tab:hover { color: var(--ink); }
+.p-tab.is-active { border-bottom-color: var(--accent); color: var(--accent-deep); font-weight: 650; }
+.p-tab:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: 5px; }
+.p-tabpanel { min-height: 100px; }
+.p-tabcard { display: flex; gap: 9px; padding: 11px; border: 1px solid var(--line); border-radius: 13px; background: var(--surface); }
+.p-tabthumb { flex: none; width: 52px; height: 52px; border-radius: 9px; background: linear-gradient(135deg, var(--peach), var(--accent)); }
+.p-tabcard b { display: block; font-size: 11.8px; font-weight: 600; line-height: 1.5; }
+.p-tabcard p { margin: 3px 0; color: var(--muted); font-size: 10.2px; line-height: 1.65; }
+.p-tabcard small { color: var(--faint); font-size: 9.3px; }
+.p-tabcomment { display: flex; gap: 8px; padding: 8px 0; border-bottom: 1px solid var(--line-soft); font-size: 10.8px; line-height: 1.6; }
+.p-tabcomment b { display: block; font-size: 10.3px; font-weight: 600; }
+.p-tabcomment p { margin: 2px 0 0; color: var(--muted); font-size: 10.7px; }
+.p-tabhistory { display: flex; flex-direction: column; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.p-tabhistory li { display: flex; align-items: flex-start; gap: 8px; }
+.p-tabhistory i { flex: none; width: 8px; height: 8px; margin-top: 4px; border: 2px solid var(--accent); border-radius: 50%; background: var(--surface); }
+.p-tabhistory b { display: block; font-size: 10.8px; font-weight: 600; }
+.p-tabhistory small { display: block; color: var(--faint); font-size: 9.3px; }
+.p-ava { display: inline-grid; place-items: center; flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--peach); color: var(--accent-deep); font-size: 10px; font-weight: 700; }
+
+/* Toast */
+.p-toast-demo { width: 100%; max-width: 500px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.p-toast-mock { display: flex; align-items: center; gap: 8px; width: 100%; max-width: 360px; padding: 10px 10px 10px 12px; border-radius: 13px; background: #231713; color: #FFF8F0; box-shadow: 0 16px 34px rgba(25, 17, 11, .25); }
+.p-toast-mock.is-closed { display: none; }
+.p-toast-ico { display: grid; place-items: center; color: #9DCEAB; }
+.p-toast-copy { display: flex; flex: 1; min-width: 0; flex-direction: column; gap: 1px; }
+.p-toast-copy b { font-size: 11.2px; font-weight: 600; }
+.p-toast-copy small { color: #C4B19D; font-size: 9.2px; }
+.p-toast-act { padding: 3px 6px; border: 1px solid rgba(255, 220, 190, .3); border-radius: 6px; color: #FFD7B8; font-size: 10px; font-weight: 600; }
+.p-toast-x { display: grid; place-items: center; width: 23px; height: 23px; border-radius: 6px; color: #C4B19D; }
+.p-toast-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+
+/* Empty slot pages in the public starter */
+.empty-slot-inner { width: 100%; max-width: 620px; margin: 0 auto; padding: 36px 22px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px; border: 1px dashed var(--line-strong); border-radius: 24px; background: var(--surface); }
+.empty-glyph { display: grid; place-items: center; width: 58px; height: 58px; border-radius: 18px; background: var(--bg); color: var(--accent); margin-bottom: 4px; }
+.empty-slot-inner h2 { margin: 2px 0 0; font-size: 26px; line-height: 1.3; font-weight: 850; letter-spacing: -.03em; }
+.empty-slot-inner p { max-width: 520px; margin: 0; color: var(--ink-soft); font-size: 13.2px; line-height: 1.8; }
+.empty-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 10px; }
+@media (max-width: 620px) {
+  .p-stack { gap: 10px; }
+  .p-row { gap: 6px; }
+  .p-panel { padding: 11px 13px; }
+  .empty-slot-inner { padding: 26px 16px; border-radius: 20px; }
+  .empty-slot-inner h2 { font-size: 22px; }
+}

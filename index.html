@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="My Kit Style Manual（MyKSM）— 57 个可交互组件提案。覆盖 Layout、Form、Data、Tile、Navigation、Feedback、Overlay、Foundation 八个族。">
+  <meta name="theme-color" content="#F6F0E3">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>My Kit Style Manual · 57 个组件，一页读懂</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles-v11.css">
+  <link rel="stylesheet" href="demo.css">
+  <script defer src="data.js"></script>
+  <script defer src="data-en.js"></script>
+  <script defer src="ui-en.js"></script>
+  <script defer src="previews.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#" data-scroll="page">跳到正文</a>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="组件导航">
+      <a class="brand" href="#/overview" aria-label="My Kit Style Manual 总览">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-copy"><strong>My Kit <span>Style Manual</span></strong><small>MyKSM · 57 interactive widgets</small></span>
+        <span class="brand-ver">v1.0</span>
+      </a>
+      <div class="side-scroller" id="sideScroller"></div>
+      <div class="side-foot">
+        <span><i class="live-dot"></i> 57 实例 · 8 族</span>
+        <span class="side-ver">v1.0-proposal</span>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="打开组件目录" aria-expanded="false" aria-controls="sidebar">
+          <span class="ic" data-ic="menu"></span>
+        </button>
+        <nav class="crumbs" aria-label="面包屑">
+          <a href="#/overview">文档</a><span>/</span><span id="crumbCat">总览</span><span>/</span><span id="crumbName">开始</span>
+        </nav>
+        <button class="search-trigger" id="searchOpen" aria-haspopup="dialog">
+          <span class="ic" data-ic="search"></span>
+          <span>搜索 57 个组件…</span>
+          <kbd>⌘ K</kbd>
+        </button>
+        <div class="top-controls" role="group" aria-label="主题与语言" data-i18n-group="topbar.controls">
+          <button class="top-control" id="themeToggle" type="button" aria-label="切换明暗主题" title="切换明暗主题">
+            <span class="ic" id="themeIcon" data-ic="sun"></span><span class="top-control-label" id="themeLabel">浅色</span>
+          </button>
+          <button class="top-control" id="langToggle" type="button" aria-label="Switch to English" title="切换到 English">
+            <span class="ic" data-ic="globe"></span><span class="top-control-label" id="langLabel">EN</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="page-wrap">
+        <main id="page" tabindex="-1"></main>
+        <aside class="toc" id="toc" aria-label="本页目录"></aside>
+      </div>
+      <footer class="page-foot" id="pageFoot"></footer>
+    </div>
+  </div>
+
+  <div class="scrim" id="scrim" hidden></div>
+
+  <div class="search-modal" id="searchModal" role="dialog" aria-modal="true" aria-labelledby="searchTitle" hidden>
+    <div class="search-panel">
+      <div class="search-head">
+        <span class="ic" data-ic="search"></span>
+        <input id="searchInput" type="search" placeholder="输入组件名、中文或类别…" autocomplete="off" spellcheck="false" aria-label="搜索组件">
+        <kbd>ESC</kbd>
+      </div>
+      <div class="search-meta"><span id="searchCount">57 个组件</span><span>↑↓ 选中 · ↵ 打开</span></div>
+      <div class="search-results" id="searchResults" role="listbox" aria-label="搜索结果"></div>
+      <div class="search-foot"><span>例如：button、轮播、dialog</span><span><kbd>⌘</kbd><kbd>K</kbd> 打开搜索</span></div>
+    </div>
+  </div>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="false"></div>
+
+  <noscript><div class="noscript">本组件文档需要启用 JavaScript 才能浏览 57 个交互示例。</div></noscript>
+</body>
+</html>
