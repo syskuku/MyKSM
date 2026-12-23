@@ -1,5 +1,7 @@
 # My Kit Style Manual (MyKSM)
 
+[English](README.md) · [简体中文](README.zh-CN.md) · [Live demo](https://syskuku.github.io/MyKSM/)
+
 An open-source starter for building a **complete design-system webpage** from design documents, product screenshots and existing code.
 
 It is a small, dependency-free static site: HTML + CSS + vanilla JavaScript. The shell includes a component directory, hash routing, search, a light/dark theme switch, a Chinese/English UI switch, code previews and three design-system voice variants.
@@ -43,7 +45,6 @@ data-en.js         English metadata for the six demos
 previews.js        six interactive preview implementations
 app.js             router, sidebar, search, i18n/theme state, TOC
 ui-en.js           English chrome labels
-skills/            the MyKSM design-system-builder skill
 ```
 
 ## Add your own component
@@ -54,7 +55,7 @@ skills/            the MyKSM design-system-builder skill
 4. If you want English metadata, add the slot to `data-en.js` and chrome labels to `ui-en.js`.
 5. Check the route, the dark theme and a 390px viewport.
 
-The `skills/myksm-design-system-builder` folder contains the step-by-step workflow for going from design docs, screenshots and code files to a new manual like this one.
+The skill now lives in its own repository: **[syskuku/myksm-design-system-builder](https://github.com/syskuku/myksm-design-system-builder)**. It contains the step-by-step workflow for going from design docs, screenshots and code files to a new manual like this one, plus a source-scan helper and quality checklist.
 
 ## Design tokens
 
